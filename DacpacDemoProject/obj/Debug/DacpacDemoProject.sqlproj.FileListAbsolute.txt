@@ -1,1 +1,5 @@
 c:\SQLProjects\DacPacDEmo\DacpacDemoProject\bin\Debug\DacpacDemoProject.dacpac
+c:\SQLProjects\DacPacDEmo\DacpacDemoProject\obj\Debug\Model.xml
+c:\SQLProjects\DacPacDEmo\DacpacDemoProject\obj\Debug\refactor.xml
+c:\SQLProjects\DacPacDEmo\DacpacDemoProject\obj\Debug\postdeploy.sql
+c:\SQLProjects\DacPacDEmo\DacpacDemoProject\obj\Debug\predeploy.sql
